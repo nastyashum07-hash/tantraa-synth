@@ -1,0 +1,18 @@
+/* Exact Figma artwork. UI geometry is relative to its 1672 × 941 viewBox. */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: linear-gradient(#f40018, #ff5300 52%, #ffed00); }
+#altar { position: fixed; inset: 0; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+#artwork { position: absolute; width: 1672px; height: 941px; transform-origin: 0 0; }
+#mandala { display: block; width: 1672px; height: 941px; pointer-events: none; }
+#hotspots, #resonance { position: absolute; inset: 0; width: 1672px; height: 941px; }
+#hotspots { pointer-events: none; }
+#resonance { pointer-events: none; }
+.hotspot { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: auto; cursor: pointer; -webkit-tap-highlight-color: transparent; outline: none; }
+.eye-surface { position: absolute; inset: 0; display: block; border-radius: 50%; background-image: url('./mandala.svg'); background-repeat: no-repeat; background-size: 1672px 941px; pointer-events: none; will-change: transform; }
+.hotspot[aria-pressed="false"] .eye-surface { filter: brightness(.38); }
+.hotspot:focus-visible { outline: 2px solid #fffde4; outline-offset: 4px; }
+.hotspot[data-flash="true"] { box-shadow: 0 0 0 2px #fffde470; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (prefers-reduced-motion: reduce) { .eye-surface { will-change: auto; } }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f40018">
+  <meta name="description" content="Tantra Synth — интерактивная мандала. Два голоса, пентатонический секвенсор и бесконечная четырёхминутная композиция.">
+  <title>Tantra Synth</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./audio-engine.js"></script>
+  <script defer src="./composition.js"></script>
+  <script defer src="./sequencer.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main id="altar" aria-label="Tantra Synth — музыкальная мандала" aria-describedby="instructions">
+    <div id="artwork">
+      <img id="mandala" src="./mandala.svg" width="1672" height="941" alt="" draggable="false">
+      <div id="hotspots"></div>
+      <canvas id="resonance" aria-hidden="true"></canvas>
+    </div>
+    <p id="instructions" class="sr-only">Центральная розетка или пробел — запуск и остановка. Большие глаза — голоса. Малые глаза — эффекты. Верхняя розетка или R — новый паттерн. Точки круга и верхние глаза — шаги. Нижние диски — тональность, два жёлтых круга — темп. Стрелки вверх и вниз — фильтр. M — выключить звук. Tab и Enter — управление элементами с клавиатуры.</p>
+    <p id="announcement" class="sr-only" aria-live="polite"></p>
+  </main>
+</body>
+</html>
